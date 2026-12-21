@@ -7,7 +7,7 @@
 <section id="login" class="panel"><h2>Login Operator</h2><input id="u" placeholder="Username" value="operator"><input id="p" type="password" placeholder="Password" value="1234"><button onclick="doLogin()">MASUK</button><div class="small">Demo login: operator / 1234</div></section>
 <section id="dashboard" class="hidden">
 <div class="panel"><div class="toprow"><h2>Dashboard Rekap</h2><button class="secondary" onclick="logout()">Keluar</button></div><label>Pilih bulan</label><input type="month" id="month" onchange="renderDashboard()">
-<div class="grid"><div class="tile">Rekom SKCK<b id="skNum">0</b><span id="skTotal">Rp0</span></div><div class="tile">Izin Keramaian<b id="krNum">0</b><span id="krTotal">Rp0</span></div></div><h3>Total pemasukan bulan</h3><div class="green" style="font-size:26px" id="grand">Rp0</div></div>
+<div class="grid"><div class="tile">Rekom SKCK<b id="skNum">0</b><span id="skTotal">Rp0</span></div><div class="tile">Izin Keramaian<b id="krNum">0</b><span id="krTotal">Rp0</span></div></div><div class="green" style="font-size:26px;margin-top:10px" id="grand">Rp0</div></div>
 <div class="grid"><div class="panel"><h2>Rekom SKCK</h2><div class="small">Rp10.000 per rekom</div><button onclick="openPage('skck')">BUKA SKCK</button></div><div class="panel"><h2>Izin Keramaian</h2><div class="small">Rp50.000 per rekom</div><button onclick="openPage('keramaian')">BUKA KERAMAIAN</button></div></div>
 </section>
 <section id="detail" class="hidden">
