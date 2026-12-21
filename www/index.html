@@ -45,7 +45,9 @@ function doLogin(){if(el('u').value==='operator'&&el('p').value==='1234'){el('lo
 function logout(){el('dashboard').classList.add('hidden');el('detail').classList.add('hidden');el('login').classList.remove('hidden')}
 function openPage(k){kind=k;el('dashboard').classList.add('hidden');el('detail').classList.remove('hidden');el('detailTitle').textContent=k==='skck'?'Rekap Rekomendasi SKCK':'Rekap Rekomendasi Izin Keramaian';updateAutoNum();renderDetail()}
 function back(){el('detail').classList.add('hidden');el('dashboard').classList.remove('hidden');renderDashboard()}
-function save(){localStorage.setItem('demoRecords',JSON.stringify(records))}\nfunction pruneRecords(){const d=today();records=records.filter(r=>r.date===d);save()}\nfunction countToday(){return records.filter(r=>r.date===today()).length}
+function save(){localStorage.setItem('demoRecords',JSON.stringify(records))}
+function pruneRecords(){const d=today();records=records.filter(r=>r.date===d);save()}
+function countToday(){return records.filter(r=>r.date===today()).length}
 function today(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
 function makeNum(no){const d=new Date(),rom=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'][d.getMonth()];return 'No : Rekom / '+no+' / '+rom+' / '+d.getFullYear()+' / Sek Pacer'}
 function updateAutoNum(){el('autoNum').textContent=makeNum(el('reg').value.trim()||'…')}
