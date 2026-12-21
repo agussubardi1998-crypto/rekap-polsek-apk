@@ -2,27 +2,19 @@
 <html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>My Recap - Rekap Rekomendasi</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#061a43,#0b3d82 55%,#071b45);color:#13264a;font-family:Arial,sans-serif;min-height:100vh}
-header{background:linear-gradient(110deg,#06183a,#073f91);color:#fff;padding:20px 18px;font-weight:800;font-size:23px;letter-spacing:.2px;border-bottom:3px solid #f5bc24;box-shadow:0 5px 18px #00102b55}
-header:before{content:'☑ ';color:#ffcc32}
-main{max-width:760px;margin:auto;padding:14px}
-.panel{background:linear-gradient(180deg,#fff,#f1f6ff);border-radius:20px;padding:18px;margin:14px 0;box-shadow:0 10px 25px #00133355;border:1px solid #dce7fb}
-h2{font-size:19px;margin:0 0 14px;color:#102c60;font-weight:800}h3{color:#12366d}
-input,button{width:100%;font-size:16px;padding:14px;margin:7px 0;border:1px solid #c8d7ee;border-radius:12px;background:#fff;color:#14284a;outline:none}
-input:focus{border-color:#1767d5;box-shadow:0 0 0 3px #1767d522}
-button{background:linear-gradient(110deg,#0874e8,#063f9e);color:white;border:0;font-weight:800;cursor:pointer;box-shadow:0 4px 9px #0b4a9b22}
-button:active{transform:scale(.99)}.secondary{background:#e5eefb;color:#103b78;box-shadow:none}.danger{background:#b42318}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.tile{background:linear-gradient(140deg,#e5efff,#c6dcff);border-radius:15px;padding:15px;color:#16427d;border:1px solid #d0e0fa}
-.tile b{display:block;font-size:25px;margin:8px 0;color:#082a66}.green{color:#087a49;font-weight:bold}
-.hidden{display:none}.item{border-top:1px solid #dce5f3;padding:14px 0;line-height:1.6}.small{font-size:13px;color:#60718e;line-height:1.5}
-.tag{font-size:12px;color:#fff;background:#426b8e;border-radius:5px;padding:4px 7px}.toprow{display:flex;justify-content:space-between;align-items:center;gap:10px}.toprow button{width:auto;min-width:95px}
-.photo{max-width:100%;max-height:230px;display:block;border-radius:12px;margin:8px 0;border:2px solid #d8e4f7}
-label{display:block;color:#486080;font-size:14px;margin:10px 0 3px}
-#login{margin-top:8vh;padding:25px 20px}#login h2{text-align:center;font-size:24px;margin:8px 0 18px}
-#login:before{content:'My Recap';display:block;text-align:center;font-size:34px;font-weight:900;font-style:italic;color:#0b3d8d;margin:10px 0 4px}#login:after{content:'Pencatatan & Rekap Rekomendasi SKCK dan Izin Keramaian';display:block;text-align:center;color:#637493;font-size:13px;margin:0 10px 20px}
-#dashboard .panel h2{display:flex;align-items:center;gap:8px}#dashboard .grid .panel{padding:14px}#detailTitle{font-size:17px}
-@media(max-width:420px){header{font-size:20px;padding:17px}main{padding:10px}.panel{padding:14px}.grid{gap:9px}.tile{padding:12px}.tile b{font-size:21px}}
+:root{--navy:#05265d;--blue:#0753b8;--gold:#f4c51b;--ink:#09275c}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(155deg,#06245a,#1765bd 58%,#07306f);color:var(--ink);font-family:Arial,sans-serif}
+header{background:linear-gradient(110deg,#031d4d,#0649a7);color:#fff;padding:15px 16px 18px;font-size:22px;font-weight:900;border-bottom:4px solid var(--gold);box-shadow:0 5px 18px #00133355}
+header:before{content:'☑ ';color:var(--gold)}header span{font-size:12px!important;margin:4px 0 0 27px!important;color:#dceaff!important}
+main{max-width:780px;margin:auto;padding:12px}.panel{background:linear-gradient(180deg,#fff,#edf4ff);border-radius:20px;padding:15px;margin:12px 0;box-shadow:0 7px 22px #00163b55;border:1px solid #d4e4ff}
+h2{font-size:19px;margin:0;color:var(--ink);font-weight:900}input,button{width:100%;font-size:15px;padding:13px;margin:6px 0;border:1px solid #c0d3f4;border-radius:12px;background:#fff;color:#122c59}
+button{background:linear-gradient(110deg,#0878ed,#0644a8);color:white;border:0;font-weight:800}.secondary{background:#e4efff;color:#10427f;box-shadow:none}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{background:linear-gradient(140deg,#e2edff,#c5dcff);border-radius:14px;padding:13px;color:#16427d;border:1px solid #d0e0fa}.tile b{display:block;font-size:23px;margin:7px 0;color:#082a66}
+.hidden{display:none}.item{border-top:1px solid #dce5f3;padding:12px 0;line-height:1.6}.small{font-size:12px;color:#60718e;line-height:1.5}.toprow{display:flex;justify-content:space-between;align-items:center;gap:10px}.toprow button{width:auto}
+.photo{max-width:100%;max-height:200px;display:block;border-radius:12px;margin:8px 0;border:2px solid #d8e4f7}label{display:block;color:#486080;font-size:13px;margin:9px 0 3px}
+#login{margin-top:8vh;padding:24px 18px}#login:before{content:'My Recap';display:block;text-align:center;font-size:34px;font-weight:900;font-style:italic;color:#0b3d8d;margin:10px 0 4px}#login:after{content:'Pencatatan & Rekap Rekomendasi SKCK dan Izin Keramaian';display:block;text-align:center;color:#637493;font-size:12px;margin:0 10px 20px}
+.pageBanner{background:linear-gradient(120deg,#04275f,#0756b8);color:#fff;border:1px solid #1794ff;border-radius:16px;padding:15px;display:flex;align-items:center;gap:13px;margin:12px 0;font-size:21px;font-weight:900}.pageBanner .symbol{font-size:30px;border-right:2px solid #fff;padding-right:13px}
+@media(max-width:420px){header{font-size:20px;padding:15px}main{padding:9px}.panel{padding:12px}.grid{gap:8px}.tile{padding:10px}.tile b{font-size:21px}.pageBanner{font-size:18px}}
 </style></head><body><header>My Recap <span style="font-size:12px;font-weight:500;display:block;margin:5px 0 0 28px;color:#dbe8ff">Rekap Rekomendasi SKCK & Izin Keramaian</span></header><main>
 <section id="login" class="panel"><h2>Login Operator</h2><input id="u" placeholder="Username" value="operator"><input id="p" type="password" placeholder="Password" value="1234"><button onclick="doLogin()">MASUK</button><div class="small">Demo login: operator / 1234</div></section>
 <section id="dashboard" class="hidden">
@@ -31,8 +23,8 @@ label{display:block;color:#486080;font-size:14px;margin:10px 0 3px}
 <div class="grid"><div class="panel"><h2>📄 Rekomendasi SKCK</h2><div class="small">Rp10.000 per rekom</div><button onclick="openPage('skck')">BUKA SKCK</button></div><div class="panel"><h2>👥 Izin Keramaian</h2><div class="small">Rp50.000 per rekom</div><button onclick="openPage('keramaian')">BUKA KERAMAIAN</button></div></div>
 </section>
 <section id="detail" class="hidden">
-<div class="panel"><div class="toprow"><h2 id="detailTitle"></h2><button class="secondary" onclick="back()">← Kembali</button></div><label>Pilih tanggal</label><input type="date" id="date" onchange="renderDetail()"><div class="grid"><div class="tile">Jumlah hari ini<b id="dayCount">0</b></div><div class="tile">Pemasukan hari ini<b id="dayIncome">Rp0</b></div></div><button onclick="document.getElementById('file').click()">📷 FOTO DOKUMEN (OPSIONAL)</button><input id="file" type="file" accept="image/*" capture="environment" onchange="scanDemo()" class="hidden"><div class="small">Ambil foto dokumen sebagai lampiran data. Nomor registrasi dan nama pemohon diisi langsung pada kolom di bawah.</div><img id="preview" class="photo hidden" alt="Foto dokumen" style="max-height:260px">
-<div id="manual"><input id="reg" placeholder="Nomor registrasi"><input id="name" placeholder="Nama pemohon"><button onclick="saveManual()">Simpan rekap</button></div>
+<div class="toprow"><h2 style="color:white" id="detailTitle"></h2><button class="secondary" onclick="back()">← Kembali</button></div><div class="pageBanner"><span class="symbol">📋</span><span id="bannerTitle">Rekomendasi</span></div><div class="panel"><label>Pilih tanggal</label><input type="date" id="date" onchange="renderDetail()"><div class="grid"><div class="tile">Jumlah hari ini<b id="dayCount">0</b></div><div class="tile">Pemasukan hari ini<b id="dayIncome">Rp0</b></div></div><h2>📷 Foto Dokumen</h2><button onclick="document.getElementById('file').click()">📷 Ambil / Pilih Foto Dokumen</button><input id="file" type="file" accept="image/*" capture="environment" onchange="scanDemo()" class="hidden"><div class="small">Ambil foto dokumen sebagai lampiran data. Nomor registrasi dan nama pemohon diisi langsung pada kolom di bawah.</div><img id="preview" class="photo hidden" alt="Foto dokumen" style="max-height:260px">
+<div class="grid"><div><label>Nomor Surat *</label><input id="reg" placeholder="Contoh: 267" oninput="updateAutoNum()"></div><div><label>Nama Pemohon *</label><input id="name" placeholder="Nama lengkap pemohon"></div></div><label>Nomor Rekomendasi (Otomatis)</label><div class="tile" id="autoNum">No : Rekom / … / … / … / Sek Pacer</div><button onclick="saveManual()">💾 Simpan Rekap</button>
 </div><div class="panel"><h2>Riwayat pada tanggal terpilih</h2><div id="list"></div></div>
 </section>
 </main>
@@ -42,11 +34,11 @@ try{records=JSON.parse(localStorage.getItem('demoRecords')||'[]')}catch(e){}
 function rp(n){return 'Rp'+n.toLocaleString('id-ID')}
 function doLogin(){if(u.value==='operator'&&p.value==='1234'){login.classList.add('hidden');dashboard.classList.remove('hidden');month.value=new Date().toISOString().slice(0,7);renderDashboard()}else alert('Login demo: operator / 1234')}
 function logout(){dashboard.classList.add('hidden');detail.classList.add('hidden');login.classList.remove('hidden')}
-function openPage(k){kind=k;dashboard.classList.add('hidden');detail.classList.remove('hidden');detailTitle.textContent=k==='skck'?'📄 Rekap Rekomendasi SKCK':'👥 Rekap Rekomendasi Izin Keramaian';date.value=new Date().toISOString().slice(0,10);renderDetail()}
+function openPage(k){kind=k;dashboard.classList.add('hidden');detail.classList.remove('hidden');detailTitle.textContent=k==='skck'?'Rekomendasi SKCK':'Rekomendasi Izin Keramaian';date.value=new Date().toISOString().slice(0,10);renderDetail()}
 function back(){detail.classList.add('hidden');dashboard.classList.remove('hidden');renderDashboard()}
-function save(){localStorage.setItem('demoRecords',JSON.stringify(records))}
+function save(){localStorage.setItem('demoRecords',JSON.stringify(records))} function updateAutoNum(){let d=date.value||new Date().toISOString().slice(0,10),p=d.split('-'),rom=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'][Number(p[1])-1];autoNum.textContent='No : Rekom / '+(reg.value.trim()||'…')+' / '+rom+' / '+p[0]+' / Sek Pacer'}
 function renderDashboard(){let m=month.value,x=records.filter(r=>r.date.slice(0,7)===m),s=x.filter(r=>r.kind==='skck').length,k=x.filter(r=>r.kind==='keramaian').length;skNum.textContent=s;krNum.textContent=k;skTotal.textContent=rp(s*rates.skck);krTotal.textContent=rp(k*rates.keramaian);grand.textContent=rp(s*rates.skck+k*rates.keramaian)}
 function renderDetail(){let d=date.value,x=records.filter(r=>r.kind===kind&&r.date===d);dayCount.textContent=x.length+' rekom';dayIncome.textContent=rp(x.length*rates[kind]);list.innerHTML='';if(!x.length){list.innerHTML='<div class="small">Belum ada rekap pada tanggal ini.</div>';return}x.slice().reverse().forEach(r=>{let div=document.createElement('div');div.className='item';div.innerHTML='<b>'+r.reg+'</b><br>Nama: '+r.name+'<br><span class="small">'+r.date+' • '+r.time+'</span><br><span class="green">'+rp(rates[kind])+'</span>';if(r.img){let im=document.createElement('img');im.className='photo';im.src=r.img;div.appendChild(im)}let b=document.createElement('button');b.className='danger';b.textContent='Hapus';b.onclick=()=>{records=records.filter(z=>z.id!==r.id);save();renderDetail()};div.appendChild(b);list.appendChild(div)})}
 function scanDemo(){let f=file.files[0];if(!f)return;let reader=new FileReader();reader.onload=()=>{window.pendingImg=reader.result;preview.src=reader.result;preview.classList.remove('hidden');alert('Foto dokumen terlampir. Silakan isi nomor registrasi dan nama pemohon, lalu simpan.');};reader.readAsDataURL(f)}
-function saveManual(){if(!reg.value.trim()||!name.value.trim()){alert('Isi nomor registrasi dan nama pemohon');return}records.push({id:Date.now(),kind,date:date.value,reg:reg.value.trim(),name:name.value.trim(),time:new Date().toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'}),img:window.pendingImg||''});save();manual.classList.add('hidden');file.value='';window.pendingImg='';renderDetail();alert('Rekap tersimpan')}
+function saveManual(){if(!reg.value.trim()||!name.value.trim()){alert('Isi nomor surat dan nama pemohon');return}let d=date.value,p=d.split('-'),rom=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'][Number(p[1])-1],full='No : Rekom / '+reg.value.trim()+' / '+rom+' / '+p[0]+' / Sek Pacer';records.push({id:Date.now(),kind,date:d,reg:full,name:name.value.trim(),time:new Date().toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'}),img:window.pendingImg||''});save();file.value='';window.pendingImg='';renderDetail();alert('Rekap tersimpan')}
 </script></body></html>
