@@ -44,7 +44,7 @@ button{background:linear-gradient(110deg,#0878ed,#0644a8);color:white;border:0;f
 <div id="revDayWrap" class="hidden"><label>Pilih tanggal</label><input id="revDay" type="date"></div><div id="revMonthWrap"><label>Pilih bulan</label><input id="revMonth" type="month"></div><div id="revYearWrap" class="hidden"><label>Pilih tahun</label><input id="revYear" type="number" min="2000" max="2100"></div><button onclick="renderReview()">🔍 Tampilkan Laporan</button>
 <h2 style="margin-top:18px">📈 Grafik Pendapatan</h2><div id="revChart" class="chartBox"></div>
 <h2 style="margin-top:18px">📋 Rincian Pendapatan</h2><div id="revTable" style="overflow-x:auto"></div>
-<h2 style="margin-top:18px">📤 Aksi Laporan</h2><div class="grid"><button onclick="printReview()">🖨️ Cetak</button><button style="background:linear-gradient(110deg,#159447,#087335)" onclick="downloadReviewPDF()">📄 Buat PDF</button></div><button style="background:linear-gradient(110deg,#7b42d6,#5426a5)" onclick="shareReviewPDF()">📲 Bagikan PDF</button><div class="small">PDF berisi ringkasan pendapatan dan rincian transaksi sesuai periode yang dipilih. Bagikan melalui menu berbagi Android ke WhatsApp, Telegram, email, atau aplikasi lain.</div>
+<h2 style="margin-top:18px">📤 Aksi Laporan</h2><div class="grid"><button style="background:linear-gradient(110deg,#159447,#087335)" onclick="downloadReviewPDF()">📄 Buat PDF</button><button style="background:linear-gradient(110deg,#7b42d6,#5426a5)" onclick="shareReviewPDF()">📲 Kirim PDF</button></div><div class="small">PDF berisi ringkasan pendapatan dan rincian transaksi sesuai periode yang dipilih. Bagikan melalui menu berbagi Android ke WhatsApp, Telegram, email, atau aplikasi lain.</div>
 </div>
 </section>
 </main>
